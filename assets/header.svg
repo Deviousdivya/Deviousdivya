@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Divya Bharat, Full Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070a16"/><stop offset="0.55" stop-color="#1b1f5c"/><stop offset="1" stop-color="#4a52c9"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#9aa5ff"/><stop offset="1" stop-color="#ffffff"/>
+      <animate attributeName="x1" values="-1;0" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="orb1"><stop offset="0" stop-color="#6b74ff" stop-opacity="0.55"/><stop offset="1" stop-color="#6b74ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb2"><stop offset="0" stop-color="#9aa5ff" stop-opacity="0.4"/><stop offset="1" stop-color="#9aa5ff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#9aa5ff" stroke-opacity="0.09"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="340" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;48 48" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <circle r="230" fill="url(#orb1)"><animate attributeName="cx" values="180;520;180" dur="11s" repeatCount="indefinite"/><animate attributeName="cy" values="60;260;60" dur="9s" repeatCount="indefinite"/></circle>
+    <circle r="260" fill="url(#orb2)"><animate attributeName="cx" values="1050;760;1050" dur="13s" repeatCount="indefinite"/><animate attributeName="cy" values="280;70;280" dur="10s" repeatCount="indefinite"/></circle>
+
+    <g font-family="Consolas, 'Courier New', monospace" font-size="22" fill="#9aa5ff" fill-opacity="0.55">
+      <text x="70" y="90">&lt;/&gt;<animate attributeName="y" values="90;70;90" dur="5s" repeatCount="indefinite"/></text>
+      <text x="1090" y="120">{ }<animate attributeName="y" values="120;98;120" dur="6s" repeatCount="indefinite"/></text>
+      <text x="130" y="290">docker<animate attributeName="y" values="290;270;290" dur="7s" repeatCount="indefinite"/></text>
+      <text x="1010" y="290">react<animate attributeName="y" values="290;268;290" dur="5.5s" repeatCount="indefinite"/></text>
+      <text x="300" y="60">django<animate attributeName="y" values="60;44;60" dur="6.5s" repeatCount="indefinite"/></text>
+      <text x="860" y="58">scrape()<animate attributeName="y" values="58;40;58" dur="7.5s" repeatCount="indefinite"/></text>
+    </g>
+
+    <text x="600" y="130" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#9aa5ff">
+      hi, i&#8217;m
+      <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.1s" fill="freeze"/>
+    </text>
+    <text x="600" y="232" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="118" font-weight="800" letter-spacing="-4" fill="url(#shine)" opacity="0">
+      Divya Bharat
+      <animate attributeName="opacity" values="0;1" dur="0.9s" begin="0.3s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 26;0 0" dur="0.9s" begin="0.3s" fill="freeze"/>
+    </text>
+    <text x="600" y="287" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="27" font-weight="600" fill="#e7eaff" opacity="0">
+      Full Stack Developer  ·  Web Scraping  ·  Machine Learning
+      <animate attributeName="opacity" values="0;1" dur="0.9s" begin="1s" fill="freeze"/>
+    </text>
+    <rect x="450" y="304" width="300" height="3" rx="1.5" fill="#9aa5ff">
+      <animate attributeName="width" values="0;300;0" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="600;450;600" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

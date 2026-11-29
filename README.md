@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b1020,50:2b2f7a,100:6b74ff&height=320&section=header&text=Divya%20Bharat&fontSize=96&animation=twinkling&fontColor=ffffff&fontAlignY=40&desc=Full%20Stack%20Developer%20%C2%B7%20Web%20Scraping%20%C2%B7%20Machine%20Learning&descAlignY=64&descSize=22" alt="Divya Bharat" width="100%" />
+<img src="https://raw.githubusercontent.com/Deviousdivya/Deviousdivya/main/assets/header.svg" alt="Divya Bharat, Full Stack Developer" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2500&pause=800&color=9AA5FF&center=true&vCenter=true&width=860&height=60&lines=Full+Stack+Developer;React+%C2%B7+Django+%C2%B7+Docker;Web+Scraping+%26+OCR+solving;Machine+Learning+with+XGBoost;Building+things+that+ship" alt="Typing animation" />
 
