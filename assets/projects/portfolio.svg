@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="3D Developer Portfolio">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#171c4a"/></linearGradient>
+<linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#6b74ff"/><stop offset=".5" stop-color="#c3a6ff"/><stop offset="1" stop-color="#6b74ff"/>
+<animate attributeName="x1" values="-1;1" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="0;2" dur="5s" repeatCount="indefinite"/></linearGradient></defs>
+<style>text{font-family:'Segoe UI',Arial,sans-serif}.n{font-size:21px;font-weight:700;fill:#fff}.d{font-size:14px;fill:#b9bfee}.s{font-size:12.5px;fill:#9aa5ff;font-family:'JetBrains Mono',monospace}
+.p{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.35}}</style>
+<rect x="2" y="2" width="476" height="196" rx="16" fill="url(#bg)" stroke="url(#br)" stroke-width="2"/>
+<circle cx="30" cy="38" r="5" fill="#28c840" class="p"/><text x="44" y="43" class="n">3D Developer Portfolio</text><text x="28" y="98" class="d">Scroll-driven 3D virtual desk with live project</text><text x="28" y="119" class="d">previews on the monitor.</text>
+<rect x="24" y="160" width="432" height="1" fill="#2b2f7a"/><text x="28" y="183" class="s">React · Three.js · Motion</text><text x="452" y="183" text-anchor="end" class="s">LIVE ↗</text></svg>
