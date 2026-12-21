@@ -60,10 +60,9 @@
 
 <div align="center">
 
-<a href="https://github.com/Deviousdivya/UPI_fraudDetection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=UPI_fraudDetection&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="UPI_fraudDetection" width="48%" /></a>
-<a href="https://github.com/Deviousdivya/hiring-copilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=hiring-copilot&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="hiring-copilot" width="48%" /></a>
-<a href="https://github.com/Deviousdivya/tokentrim"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=tokentrim&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="tokentrim" width="48%" /></a>
-<a href="https://github.com/Deviousdivya/netguard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=netguard&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="netguard" width="48%" /></a>
+<a href="https://github.com/Deviousdivya/UPI_fraudDetection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=UPI_fraudDetection&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="UPI_fraudDetection" width="32%" /></a>
+<a href="https://github.com/Deviousdivya/netguard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=netguard&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="netguard" width="32%" /></a>
+<a href="https://github.com/Deviousdivya/Modern-Landing-Page"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=Modern-Landing-Page&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="Modern-Landing-Page" width="32%" /></a>
 
 </div>
 
