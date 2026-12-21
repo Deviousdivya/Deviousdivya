@@ -2,18 +2,18 @@
 
 <img src="https://raw.githubusercontent.com/Deviousdivya/Deviousdivya/main/assets/header.svg" alt="Divya Bharat, Full Stack Developer" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2600&pause=900&color=9AA5FF&center=true&vCenter=true&width=900&height=60&lines=Full+Stack+Developer;React+%C2%B7+Next.js+%C2%B7+Django+%C2%B7+Docker;Machine+Learning+that+ships+to+production;Open+to+internships+and+entry-level+roles" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=900&height=60&lines=Full+Stack+Developer;React+%C2%B7+Next.js+%C2%B7+Django+%C2%B7+Docker;Machine+Learning+that+ships+to+production;Open+to+internships+and+entry-level+roles" alt="Typing animation" />
 
-<a href="https://3d-developer-portfolio-delta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6b74ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://3d-developer-portfolio-delta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-a78bfa?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/divya-bharat-348868276"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=divyabharat1407@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=Deviousdivya&label=Profile%20views&color=6b74ff&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Deviousdivya&label=Profile%20views&color=a78bfa&style=for-the-badge" alt="Profile views" />
 
 <br/>
 
 <a href="https://github.com/Deviousdivya?tab=followers"><img src="https://img.shields.io/github/followers/Deviousdivya?style=social" alt="Followers" /></a>
-<a href="https://github.com/Deviousdivya?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDeviousdivya&query=%24.public_repos&label=Public%20repos&color=6b74ff&style=flat-square" alt="Public repos" /></a>
-<img src="https://img.shields.io/github/last-commit/Deviousdivya/Smart-roots?label=Last%20commit&color=6b74ff&style=flat-square" alt="Last commit" />
+<a href="https://github.com/Deviousdivya?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDeviousdivya&query=%24.public_repos&label=Public%20repos&color=a78bfa&style=flat-square" alt="Public repos" /></a>
+<img src="https://img.shields.io/github/last-commit/Deviousdivya/Smart-roots?label=Last%20commit&color=a78bfa&style=flat-square" alt="Last commit" />
 
 </div>
 
@@ -27,16 +27,16 @@
 
 <div align="center">
 
-**Frontend**<br/>
+<img src="https://img.shields.io/badge/Frontend-22d3ee?style=flat-square&labelColor=0a0e1f" alt="Frontend" /><br/>
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,threejs,vite&perline=10" alt="Frontend" />
 
-**Backend and data**<br/>
+<img src="https://img.shields.io/badge/Backend%20%26%20Data-a78bfa?style=flat-square&labelColor=0a0e1f" alt="Backend%20%26%20Data" /><br/>
 <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs,express,mysql,postgres,prisma&perline=8" alt="Backend" />
 
-**Machine learning**<br/>
+<img src="https://img.shields.io/badge/Machine%20Learning-f472b6?style=flat-square&labelColor=0a0e1f" alt="Machine%20Learning" /><br/>
 <img src="https://skillicons.dev/icons?i=sklearn,tensorflow&perline=4" alt="ML" /> ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
 
-**DevOps and tools**<br/>
+<img src="https://img.shields.io/badge/DevOps%20%26%20Tools-fbbf24?style=flat-square&labelColor=0a0e1f" alt="DevOps%20%26%20Tools" /><br/>
 <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,vscode,c,cpp&perline=8" alt="Tools" />
 
 </div>
@@ -60,10 +60,10 @@
 
 <div align="center">
 
-<a href="https://github.com/Deviousdivya/UPI_fraudDetection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=UPI_fraudDetection&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="UPI_fraudDetection" width="48%" /></a>
-<a href="https://github.com/Deviousdivya/hiring-copilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=hiring-copilot&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="hiring-copilot" width="48%" /></a>
-<a href="https://github.com/Deviousdivya/tokentrim"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=tokentrim&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="tokentrim" width="48%" /></a>
-<a href="https://github.com/Deviousdivya/netguard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=netguard&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="netguard" width="48%" /></a>
+<a href="https://github.com/Deviousdivya/UPI_fraudDetection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=UPI_fraudDetection&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="UPI_fraudDetection" width="48%" /></a>
+<a href="https://github.com/Deviousdivya/hiring-copilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=hiring-copilot&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="hiring-copilot" width="48%" /></a>
+<a href="https://github.com/Deviousdivya/tokentrim"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=tokentrim&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="tokentrim" width="48%" /></a>
+<a href="https://github.com/Deviousdivya/netguard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=netguard&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="netguard" width="48%" /></a>
 
 </div>
 
@@ -71,10 +71,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Deviousdivya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="GitHub stats" height="190" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deviousdivya&layout=donut&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff" alt="Top languages" height="190" />
+<img src="https://github-readme-stats.vercel.app/api?username=Deviousdivya&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&bg_color=0a0e1f&border_radius=16" alt="GitHub stats" height="190" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deviousdivya&layout=donut&theme=radical&hide_border=true&bg_color=0a0e1f&border_radius=16" alt="Top languages" height="190" />
 
-<img src="https://streak-stats.demolab.com?user=Deviousdivya&theme=tokyonight&hide_border=true&background=0b1020&ring=9aa5ff&fire=9aa5ff&currStreakLabel=9aa5ff" alt="Streak" width="80%" />
+<img src="https://streak-stats.demolab.com?user=Deviousdivya&theme=radical&hide_border=true&background=0a0e1f&border_radius=16&ring=22d3ee&fire=fb923c&currStreakLabel=22d3ee" alt="Streak" width="80%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deviousdivya/Deviousdivya/output/github-snake-dark.svg" />
@@ -104,9 +104,9 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=9AA5FF&center=true&vCenter=true&width=760&height=50&lines=Open+to+internships+and+entry-level+roles;Let%27s+build+something+together" alt="Get in touch" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&height=50&lines=Open+to+internships+and+entry-level+roles;Let%27s+build+something+together" alt="Get in touch" />
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=divyabharat1407@gmail.com"><img src="https://img.shields.io/badge/divyabharat1407%40gmail.com-6b74ff?style=for-the-badge&logo=gmail&logoColor=white" alt="divyabharat1407%40gmail.com" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=divyabharat1407@gmail.com"><img src="https://img.shields.io/badge/divyabharat1407%40gmail.com-a78bfa?style=for-the-badge&logo=gmail&logoColor=white" alt="divyabharat1407%40gmail.com" /></a>
 
 </div>
 

@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="Emotional Intelligence System">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#171c4a"/></linearGradient>
-<linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#6b74ff"/><stop offset=".5" stop-color="#c3a6ff"/><stop offset="1" stop-color="#6b74ff"/>
-<animate attributeName="x1" values="-1;1" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="0;2" dur="5s" repeatCount="indefinite"/></linearGradient></defs>
-<style>text{font-family:'Segoe UI',Arial,sans-serif}.n{font-size:21px;font-weight:700;fill:#fff}.d{font-size:14px;fill:#b9bfee}.s{font-size:12.5px;fill:#9aa5ff;font-family:'JetBrains Mono',monospace}
-.p{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.35}}</style>
-<rect x="2" y="2" width="476" height="196" rx="16" fill="url(#bg)" stroke="url(#br)" stroke-width="2"/>
-<circle cx="30" cy="38" r="5" fill="#28c840" class="p"/><text x="44" y="43" class="n">Emotional Intelligence System</text><text x="28" y="98" class="d">Two-minute check-in that estimates emotional state</text><text x="28" y="119" class="d">and suggests one next step.</text>
-<rect x="24" y="160" width="432" height="1" fill="#2b2f7a"/><text x="28" y="183" class="s">Python · Naive Bayes · Vercel</text><text x="452" y="183" text-anchor="end" class="s">LIVE ↗</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="Emotional Intelligence System">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e1f"/><stop offset="1" stop-color="#151a38"/></linearGradient>
+<linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/><animate attributeName="x1" values="-1;1" dur="4s" repeatCount="indefinite"/><animate attributeName="x2" values="0;2" dur="4s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".35"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:'Segoe UI',Arial,sans-serif}.n{font-size:21px;font-weight:800;fill:#fff}.d{font-size:14.5px;fill:#cbd5e1}.s{font-size:12px;fill:#fff;font-weight:600}.v{font-size:12px;font-weight:700;fill:#a78bfa;font-family:'JetBrains Mono',monospace}
+.p{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.3}}.f{animation:fl 3.5s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-4px)}}</style>
+<rect x="2" y="2" width="476" height="216" rx="18" fill="url(#bg)"/><rect x="2" y="2" width="476" height="216" rx="18" fill="url(#gl)"/>
+<rect x="2" y="2" width="476" height="216" rx="18" fill="none" stroke="url(#br)" stroke-width="2.5"/>
+<g class="f"><text x="28" y="50" font-size="26">🧠</text></g><text x="68" y="50" class="n">Emotional Intelligence System</text>
+<circle cx="452" cy="40" r="5" fill="#34d399" class="p"/><text x="440" y="44" text-anchor="end" class="v">LIVE</text>
+<rect x="28" y="64" width="60" height="3" rx="1.5" fill="url(#br)"/><text x="28" y="104" class="d">Two-minute check-in that estimates emotional state</text><text x="28" y="126" class="d">and suggests one small next step.</text><rect x="28" y="168" width="72" height="26" rx="13" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-opacity=".6"/><text x="64.0" y="185" text-anchor="middle" class="s">Python</text><rect x="108" y="168" width="112" height="26" rx="13" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-opacity=".6"/><text x="164.0" y="185" text-anchor="middle" class="s">Naive Bayes</text><rect x="228" y="168" width="72" height="26" rx="13" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-opacity=".6"/><text x="264.0" y="185" text-anchor="middle" class="s">Vercel</text></svg>
