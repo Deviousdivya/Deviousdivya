@@ -74,6 +74,25 @@
 | **Emotional Intelligence System** | NLP system that predicts emotions and their intensity from user reflections using TF-IDF and XGBoost, then recommends actions through a confidence-aware decision engine. | Python, Scikit-learn, XGBoost | [Live](https://emotional-intelligence-system-sigma.vercel.app) · [Code](https://github.com/Deviousdivya/Emotional_Intelligence_System) |
 | **NetGuard AI** | Telecom network fault prediction system that uses machine learning on location, severity and log-volume data to help engineers spot fault patterns early. | Python, FastAPI, XGBoost, React | [Live](https://netguard-ai-pi.vercel.app) · [Code](https://github.com/Deviousdivya/netguard) |
 
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:6b74ff,100:2b2f7a&height=70&section=header&text=Featured%20repositories&fontSize=34&fontColor=ffffff" alt="Featured repositories" width="100%" />
+
+<div align="center">
+
+<a href="https://github.com/Deviousdivya/Smart-roots"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=Smart-roots&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="Smart-roots" width="48%" /></a>
+<a href="https://github.com/Deviousdivya/spaceshare"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=spaceshare&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="spaceshare" width="48%" /></a>
+<a href="https://github.com/Deviousdivya/tripwise"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=tripwise&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="tripwise" width="48%" /></a>
+<a href="https://github.com/Deviousdivya/UPI_fraudDetection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=UPI_fraudDetection&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="UPI_fraudDetection" width="48%" /></a>
+<a href="https://github.com/Deviousdivya/hiring-copilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=hiring-copilot&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="hiring-copilot" width="48%" /></a>
+<a href="https://github.com/Deviousdivya/tokentrim"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Deviousdivya&repo=tokentrim&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" alt="tokentrim" width="48%" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:6b74ff,100:2b2f7a&height=70&section=header&text=Currently&fontSize=34&fontColor=ffffff" alt="Currently" width="100%" />
+
+- 🔭 Hardening **Smart-roots** (career guidance with an in-browser ML model), **Emotional Intelligence System** and **Venom Snake Detector** with tests, CI, API docs and security policies.
+- 🌱 Learning: system design, observability and CI/CD.
+- 🤝 Open to internships, entry-level roles and collaboration.
+
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:6b74ff,100:2b2f7a&height=70&section=header&text=GitHub%20stats&fontSize=34&fontColor=ffffff" alt="GitHub stats" width="100%" />
 
 <div align="center">
@@ -89,14 +108,15 @@
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Deviousdivya/Deviousdivya/output/github-snake-dark.svg" width="90%" />
 </picture>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Deviousdivya&bg_color=0b1020&color=9aa5ff&line=6b74ff&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="95%" />
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:6b74ff,100:2b2f7a&height=70&section=header&text=Achievements&fontSize=34&fontColor=ffffff" alt="Achievements" width="100%" />
 
 <p align="center">
-  <a href="https://github.com/Deviousdivya?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" alt="Pair Extraordinaire" title="Pair Extraordinaire" width="110" height="110" /></a>
   <a href="https://github.com/Deviousdivya?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" alt="Pull Shark" title="Pull Shark" width="110" height="110" /></a>
-  <a href="https://github.com/Deviousdivya?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" alt="YOLO" title="YOLO" width="110" height="110" /></a>
+  <a href="https://github.com/Deviousdivya?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Quickdraw" title="Quickdraw" width="110" height="110" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:6b74ff,100:2b2f7a&height=70&section=header&text=Education&fontSize=34&fontColor=ffffff" alt="Education" width="100%" />
