@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Featured Projects">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
-<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#fb923c" stop-opacity="0"/><stop offset=".5" stop-color="#fb923c"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient>
-<filter id="gl"><feGaussianBlur stdDeviation="6"/></filter></defs>
-<style>.t{font:800 38px 'Segoe UI',Arial,sans-serif;fill:url(#g)}.s{font:500 15px 'JetBrains Mono',Consolas,monospace;fill:#94a3b8}.a{opacity:0;animation:i .9s ease forwards}@keyframes i{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}</style>
-<g class="a"><text x="600" y="52" text-anchor="middle" class="t" filter="url(#gl)" opacity=".5">Featured Projects</text><text x="600" y="52" text-anchor="middle" class="t">Featured Projects</text>
-<text x="600" y="78" text-anchor="middle" class="s">things I have shipped</text></g>
-<rect x="100" y="94" width="1000" height="3" rx="1.5" fill="url(#l)"/><circle cy="95.5" r="5" fill="#fff"><animate attributeName="cx" values="100;1100;100" dur="6s" repeatCount="indefinite"/></circle>
-<circle cy="95.5" r="12" fill="#fb923c" opacity=".5" filter="url(#gl)"><animate attributeName="cx" values="100;1100;100" dur="6s" repeatCount="indefinite"/></circle></svg>
