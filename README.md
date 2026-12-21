@@ -108,7 +108,6 @@
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Deviousdivya/Deviousdivya/output/github-snake-dark.svg" width="90%" />
 </picture>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Deviousdivya&bg_color=0b1020&color=9aa5ff&line=6b74ff&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="95%" />
 
 </div>
 
